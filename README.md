@@ -17,12 +17,11 @@ El flujo está controlado por etapas y no constituye un conjunto de agentes con 
 ## Arquitectura
 
 ```text
-React → FastAPI → LangGraph: análisis → revisión humana → investigación
-                                                    ↓
-                            arquitectura → riesgos → revisión → informe
-                                  ↑                      │
-                                  └── corrección limitada┘
-                                   
+React → FastAPI → análisis → revisión humana → investigación
+       → arquitectura → riesgos → revisión → informe
+                            ↑         │
+                            └─ corrección limitada
+
 Investigación → MCP local → recuperación vectorial / léxica
               → búsqueda web pública (cuando está disponible)
 Persistencia → SQLite local · Modelos → Gemini u Ollama
@@ -93,3 +92,4 @@ En una evaluación de cambios de datos de pago, Qwen3 8B generó una propuesta q
 Los modelos externos pueden presentar límites de cuota o errores temporales. El registro de tokens depende de los datos comunicados por el proveedor y puede ser parcial; cualquier precio mostrado es una referencia hipotética, no una factura. La versión inglesa puede conservar mensajes o documentos en su idioma original. El cliente MCP independiente se ha probado con el mismo SDK, no con otra implementación.
 
 Esta aplicación está pensada para uso local y no incorpora autenticación ni controles de seguridad de producción. Usa información pública o de ejemplo: las peticiones enviadas a Gemini y las consultas de búsqueda web salen del equipo. No expongas la API a Internet sin diseñar autenticación, permisos y protección de datos.
+
