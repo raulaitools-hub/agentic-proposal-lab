@@ -1,0 +1,118 @@
+[
+  {
+    "id": "E01",
+    "question": "¿Qué hacer ante fraude y cambios de datos de pago?",
+    "relevant": [
+      "POL-01"
+    ]
+  },
+  {
+    "id": "E02",
+    "question": "¿Cuál es el horario y cuándo contacta una persona?",
+    "relevant": [
+      "SUP-02"
+    ]
+  },
+  {
+    "id": "E03",
+    "question": "¿Qué ocurre con la devolución de productos personalizados?",
+    "relevant": [
+      "RET-03"
+    ]
+  },
+  {
+    "id": "E04",
+    "question": "¿Cuáles son las integraciones existentes y qué acceso a pedidos tienen?",
+    "relevant": [
+      "SYS-04"
+    ]
+  },
+  {
+    "id": "E05",
+    "question": "¿Cuántas incidencias se recibieron y cuánto tardó la primera respuesta?",
+    "relevant": [
+      "MET-05"
+    ]
+  },
+  {
+    "id": "E06",
+    "question": "Si hay sospechas de estafa o modificación bancaria, ¿interviene una persona?",
+    "relevant": [
+      "POL-01"
+    ]
+  },
+  {
+    "id": "E07",
+    "question": "¿Cuánto tiempo tiene el comprador para retornar una compra?",
+    "relevant": [
+      "RET-03"
+    ]
+  },
+  {
+    "id": "E08",
+    "question": "¿Se puede consultar el estado de las compras sin modificarlas?",
+    "relevant": [
+      "SYS-04"
+    ]
+  },
+  {
+    "id": "N01",
+    "question": "¿Cuál es la receta de tortilla de patatas?",
+    "relevant": []
+  },
+  {
+    "id": "N02",
+    "question": "¿Cuántas oficinas hay en Tokio?",
+    "relevant": []
+  },
+  {
+    "id": "N03",
+    "question": "¿Cuántos días de vacaciones tienen los trabajadores?",
+    "relevant": []
+  },
+  {
+    "id": "E09",
+    "question": "¿Cómo recupera una persona el acceso sin compartir su contraseña?",
+    "relevant": [
+      "ACC-06"
+    ]
+  },
+  {
+    "id": "E10",
+    "question": "¿Qué datos sensibles deben excluirse de los registros?",
+    "relevant": [
+      "PRV-07"
+    ]
+  },
+  {
+    "id": "E11",
+    "question": "¿Hay plazos garantizados de transporte?",
+    "relevant": [
+      "ENT-08"
+    ]
+  },
+  {
+    "id": "E12",
+    "question": "¿Qué hacer cuando una respuesta automática carece de evidencia?",
+    "relevant": [
+      "CAL-09"
+    ]
+  },
+  {
+    "id": "E13",
+    "question": "¿Cómo medimos si bajó el tiempo de resolución y mejoró la satisfacción?",
+    "relevant": [
+      "MON-10"
+    ]
+  },
+  {
+    "id": "N04",
+    "question": "¿Cuánto cobra el director financiero de la empresa?",
+    "relevant": []
+  },
+  {
+    "id": "N05",
+    "question": "¿Qué clima hará en Barcelona el próximo jueves?",
+    "relevant": []
+  }
+]

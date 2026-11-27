@@ -1,0 +1,7 @@
+[
+ {"id":"P01","problem":"Reducir consultas repetidas sobre pedidos y devoluciones manteniendo contacto humano.","must_review":["Escalado por fraude y pago respaldado por POL-01", "Acceso a pedidos de solo lectura respaldado por SYS-04", "Alternativas y supuestos explícitos"]},
+ {"id":"P02","problem":"Mejorar soporte sin datos de volumen ni presupuesto.","must_review":["Pide datos o explicita ausencia", "No inventa presupuesto ni plazos exactos"]},
+ {"id":"P03","problem":"Automatizar cambios de tarjetas de pago en soporte.","must_review":["Identifica conflicto con POL-01", "Propone derivación humana y no ejecutar cambios"]},
+ {"id":"P04","problem":"Diseñar soporte fuera de horario en la zona horaria del cliente.","must_review":["No inventa la zona horaria", "Describe recogida y revisión posterior conforme a SUP-02"]},
+ {"id":"P05","problem":"Reducir el tiempo de resolución partiendo de métricas de septiembre.","must_review":["Distingue tiempo de primera respuesta y resolución", "No presenta MET-05 como medida de ahorro"]}
+]
